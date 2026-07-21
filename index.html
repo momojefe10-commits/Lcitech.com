@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Centre Informatique | Développement Web - Maintenance - Secrétariat | Bénin</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', Arial, sans-serif; 
+            margin: 0; 
+            background: #f4f4f4; 
+            color: #333; 
+        }
+        /* COULEURS PRO : BLEU + VERT */
+        .entete { 
+            background: linear-gradient(135deg, #004aad, #007bff);
+            color: white; 
+            text-align: center; 
+            padding: 60px 20px; 
+        }
+        .logo {
+            width: 120px;
+            height: 120px;
+            background: white;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 40px;
+            color: #004aad;
+            font-weight: bold;
+        }
+        .menu {
+            background: #002c5f;
+            padding: 15px;
+            text-align: center;
+        }
+        .menu a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+        }
+        .carte { 
+            background: white; 
+            width: 85%; 
+            max-width: 1000px;
+            margin: 30px auto; 
+            padding: 40px; 
+            border-radius: 15px; 
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1); 
+        }
+        h1, h2 { color: #004aad; }
+        .services { display: flex; gap: 25px; flex-wrap: wrap; justify-content: center; }
+        .service { 
+            background: #e6f0ff; 
+            padding: 25px; 
+            border-radius: 12px; 
+            width: 280px; 
+            text-align: center;
+            border-top: 4px solid #004aad;
+        }
+        .btn { 
+            background: #25D366; 
+            color: white; 
+            padding: 15px 30px; 
+            border-radius: 30px; 
+            text-decoration: none; 
+            display: inline-block; 
+            margin: 10px;
+            font-weight: bold;
+        }
+        .btn-2 { background: #004aad; }
+        .image-service {
+            width: 100%;
+            height: 120px;
+            background: #ddd;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+        }
+        footer { 
+            background: #002c5f; 
+            color: white; 
+            text-align: center; 
+            padding: 30px; 
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- MENU -->
+    <div class="menu">
+        <a href="#accueil">Accueil</a>
+        <a href="#services">Services</a>
+        <a href="#apropos">À Propos</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <!-- EN-TÊTE -->
+    <div class="entete" id="accueil">
+        <div class="logo">LCI</div>
+        <h1>LE CENTRE INFORMATIQUE</h1>
+        <p>Votre partenaire Digital au Bénin</p>
+        <p>Développement Web | Maintenance | Secrétariat</p>
+        <a href="https://wa.me/2290155522753" class="btn">WhatsApp</a>
+        <a href="tel:0155522753" class="btn btn-2">Appeler</a>
+    </div>
+
+    <!-- SERVICES -->
+    <div class="carte" id="services">
+        <h2>Nos Services</h2>
+        <div class="services">
+            <div class="service">
+                <div class="image-service">[Image: Code Web]</div>
+                <h3>Développement Web</h3>
+                <p>Création de sites vitrine, e-commerce, portfolio pour entreprises et particuliers.</p>
+            </div>
+            <div class="service">
+                <div class="image-service">[Image: PC Réparation]</div>
+                <h3>Maintenance Informatique</h3>
+                <p>Réparation PC, installation logiciel, antivirus, conseil et dépannage à domicile.</p>
+            </div>
+            <div class="service">
+                <div class="image-service">[Image: Bureau]</div>
+                <h3>Secrétariat Bureautique</h3>
+                <p>CV, Lettres, Affiches, Cartes de visite, Saisie, Impression, Montage vidéo.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- À PROPOS -->
+    <div class="carte" id="apropos">
+        <h2>À Propos de Nous</h2>
+        <p>Basé à <b>Parakou, Bénin</b>, Le Centre Informatique accompagne les entreprises, commerçants et étudiants dans leur transformation digitale. 
+        Notre mission : vous offrir des solutions simples, rapides et abordables pour grandir avec le numérique.</p>
+        <p><b>Fondateur :</b> YERIMA N'GOBI Mohamed - Diplômé en Maintenance Informatique</p>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="carte" id="contact">
+        <h2>Contactez-Nous</h2>
+        <p><b>Adresse</b> : Parakou, Bénin</p>
+        <p><b>WhatsApp</b> : 01 55 52 27 53</p>
+        <p><b>Téléphone</b> : 01 42 53 36 38</p>
+        <p><b>Email</b> : momojefe10@gmail.com</p>
+        <p><b>TikTok</b> : @mrbenzz80</p>
+        <a href="https://wa.me/2290155522753" class="btn">Demander un Devis</a>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 LE CENTRE INFORMATIQUE | Tous droits réservés | Made in Bénin 🇧🇯</p>
+    </footer>
+
+</body>
+</html>
